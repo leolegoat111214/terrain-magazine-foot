@@ -2,6 +2,8 @@ import type { ReactNode } from "react";
 
 import { formationLegend, legends, pitchLegend } from "./content";
 import { FormationDiagram, PitchDiagram } from "./diagrams";
+import tribune from "../../assets/tribune.jpg";
+import feminin from "../../assets/feminin.jpg";
 
 const prose = "space-y-5 text-[1.0625rem] leading-[1.75] text-foreground/90";
 
@@ -299,6 +301,29 @@ export function Supporters() {
         </div>
       </div>
 
+      <figure data-reveal className="relative mt-16 overflow-hidden border-y border-border md:mt-28">
+        <img
+          src={tribune}
+          alt="Tribune populaire bondée la nuit : silhouettes de supporters, écharpes et drapeaux levés au-dessus des têtes."
+          loading="lazy"
+          decoding="async"
+          width={1536}
+          height={1024}
+          className="h-[38svh] w-full object-cover [filter:grayscale(0.9)_contrast(1.08)_brightness(0.92)] md:h-[54svh]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,var(--deep)_2%,transparent_50%)] mix-blend-multiply"
+        />
+        <figcaption className="absolute inset-x-0 bottom-0">
+          <div className="mx-auto max-w-[1500px] px-5 pb-5 md:px-10 md:pb-7">
+            <p className="label-caps text-foreground/90">
+              Le chant part d’une tribune et gagne tout le stade.
+            </p>
+          </div>
+        </figcaption>
+      </figure>
+
       <div className="mt-16 bg-secondary md:mt-28">
         <figure data-reveal className={`${shell} grid gap-8 py-16 md:py-28 lg:grid-cols-12`}>
           <span
@@ -343,13 +368,29 @@ export function Feminin() {
           }
         />
         <div className="mt-12 grid gap-10 md:mt-20 lg:grid-cols-12">
-          <p
+          <div
             data-reveal
-            className="text-xl leading-relaxed md:text-2xl lg:col-span-4 lg:sticky lg:top-28 lg:self-start"
+            className="lg:col-span-4 lg:sticky lg:top-28 lg:self-start"
           >
-            Longtemps tenu à l’écart, le football des femmes a retrouvé ses terrains, puis son
-            public.
-          </p>
+            <p className="text-xl leading-relaxed md:text-2xl">
+              Longtemps tenu à l’écart, le football des femmes a retrouvé ses terrains, puis son
+              public.
+            </p>
+            <figure className="mt-8 border-t border-border pt-5">
+              <img
+                src={feminin}
+                alt="Joueuses de football vues de dos courant après le ballon sur une pelouse, en plein jour."
+                loading="lazy"
+                decoding="async"
+                width={1536}
+                height={1024}
+                className="w-full object-cover [filter:saturate(0.7)_brightness(0.9)_contrast(1.03)]"
+              />
+              <figcaption className="label-caps mt-3 text-muted-foreground">
+                Des terrains reconquis, un public retrouvé.
+              </figcaption>
+            </figure>
+          </div>
           <div data-reveal className={`${prose} lg:col-span-7 lg:col-start-6`}>
             <p>
               Le football féminin n’est pas une nouveauté : des femmes jouent depuis les débuts du

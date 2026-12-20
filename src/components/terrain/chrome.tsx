@@ -1,3 +1,5 @@
+import heroPitch from "../../assets/hero-pitch.jpg";
+
 import { CentreCircleMark } from "./diagrams";
 import { footerLinks, navLinks } from "./content";
 
@@ -65,6 +67,17 @@ export function Hero() {
       id="top"
       className="stadium-night relative flex min-h-[86svh] flex-col overflow-hidden border-b border-border sm:min-h-[calc(100svh-6rem)] lg:min-h-[calc(100svh-4rem)]"
     >
+      <img
+        src={heroPitch}
+        alt="Terrain de football vide dans un stade la nuit, projecteurs allumés au-dessus des tribunes."
+        width={1672}
+        height={941}
+        className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-55"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,var(--deep)_4%,color-mix(in_oklab,var(--deep)_72%,transparent)_46%,color-mix(in_oklab,var(--deep)_40%,transparent)_100%)]"
+      />
       <CentreCircleMark className="pointer-events-none absolute inset-x-0 bottom-0 h-[38%] w-full" />
       <div className="relative mx-auto flex w-full max-w-[1500px] flex-1 flex-col px-5 pb-8 pt-8 md:px-10 md:pt-12">
         <div className="flex items-baseline justify-between gap-4 border-b border-border pb-3">

@@ -1,58 +1,56 @@
-# TERRAIN — magazine de culture football
+# TERRAIN — Magazine de football
 
-Site éditorial français consacré à la culture du football : le jeu, ses légendes, la tactique, les tribunes et le football au féminin. Ni scores, ni paris — des textes, des schémas et du temps pour regarder le jeu.
+Site éditorial consacré à la culture football : le jeu, les légendes, la tactique, les supporters et le football au féminin.
 
-Le site est une page unique, avec navigation par ancres.
+Le site est en ligne via GitHub Pages : **https://leolegoat111214.github.io/terrain-magazine-foot/**
 
-## Contenu
+## Contenu du dépôt
 
-| Section | Sujet |
+| Dossier | Rôle |
 | --- | --- |
-| 01 — Le jeu | Ce qu'est le football, les règles de base, schéma du terrain légendé |
-| 02 — Légendes | Pelé, Maradona, Zidane, Marta |
-| 03 — Tactique | Le 4-3-3 et le pressing, schéma de formation |
-| 04 — Supporters | Les tribunes et la culture populaire du football |
-| 05 — Le foot au féminin | Le développement du football féminin |
+| racine | Version statique du site (Vite + React + Tailwind), celle qui est publiée en ligne |
+| `docs/` | Version compilée du site, servie par GitHub Pages |
+| `lovable/` | Version d'origine générée dans Lovable (TanStack Start), conservée pour référence |
 
-## Direction artistique
+## Lancer le site en local
 
-Stade la nuit : fond charbon (`#11150F`), vert pelouse profond, blanc craie et un vert lime acide (`#C8F751`) réservé aux accents. Titres en Anton, texte courant en Inter. Les schémas de terrain sont des SVG dessinés à la main, sans image externe.
-
-## Stack
-
-- TanStack Start + React
-- TypeScript
-- Tailwind CSS v4
-- Composants shadcn/ui disponibles dans `src/components/ui`
-
-Le code du site vit dans `src/components/terrain` :
-
-- `chrome.tsx` — en-tête, hero, pied de page
-- `sections.tsx` — les cinq sections éditoriales
-- `diagrams.tsx` — les schémas SVG du terrain et du 4-3-3
-- `content.ts` — tous les textes et libellés
-- `use-scroll-reveal.ts` — apparitions sobres au scroll
-
-## Lancer le projet en local
-
-Node.js et npm sont nécessaires.
-
-```sh
+```bash
 npm install
 npm run dev
 ```
 
-Le site est servi sur `http://localhost:3000`.
+Le site s'ouvre sur `http://localhost:5173`.
 
-Autres commandes :
+## Reconstruire la version publiée
 
-```sh
-npm run build     # build de production
-npm run preview   # prévisualiser le build
-npm run lint      # ESLint
-npm run test      # tests Vitest
+```bash
+npm run build
 ```
 
-## Origine du projet
+Le résultat est écrit dans `dist/`. Pour mettre à jour le site en ligne, copiez ce dossier dans `docs/` puis poussez :
 
-Le site a été généré avec [Lovable](https://lovable.dev) à partir d'un brief éditorial et graphique, puis repris dans ce dépôt. Les correctifs de finition (navigation mobile sur deux lignes sans débordement, hauteur du hero sur mobile, guillemet de la citation, mention du pied de page) ont été appliqués dans le code de ce dépôt.
+```bash
+rm -rf docs && cp -r dist docs && touch docs/.nojekyll
+git add -A && git commit -m "Mise à jour du site" && git push
+```
+
+GitHub Pages republie automatiquement en une minute environ.
+
+## Images
+
+Les photographies sont dans `public/images/` (originaux PNG) et `src/assets/` (versions JPEG utilisées par les composants) : stade de nuit, ballon sur point de penalty, tribune, filet de but et terrain lors d'un match féminin.
+
+## Structure éditoriale
+
+1. **Le jeu** — ce qui fait du football une langue commune.
+2. **Légendes** — les figures qui ont façonné l'histoire du jeu.
+3. **Tactique** — schémas de terrain et lecture des systèmes.
+4. **Supporters** — la tribune comme moteur du match.
+5. **Le foot au féminin** — un public et des terrains retrouvés.
+
+## Technique
+
+- React 19 + TypeScript
+- Vite 7
+- Tailwind CSS 4
+- Typographies Anton (titres) et Inter (texte)
