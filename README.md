@@ -36,9 +36,11 @@ git add -A && git commit -m "Mise à jour du site" && git push
 
 GitHub Pages republie automatiquement en une minute environ.
 
-## Images
+## Images et vidéo
 
-Les photographies sont dans `public/images/` (originaux PNG) et `src/assets/` (versions JPEG utilisées par les composants) : stade de nuit, ballon sur point de penalty, tribune, filet de but et terrain lors d'un match féminin.
+Les originaux haute définition sont dans `assets-sources/` (PNG et MP4). Les versions utilisées par le site sont dans `src/assets/` : stade de nuit, ballon sur point de penalty, tribune, filet de but, terrain lors d'un match féminin, et trois portraits de joueurs (course, jeu de tête, plongeon du gardien).
+
+Le film « Le geste, avant l'idée » est un montage muet de 16 secondes assemblé à partir de ces trois portraits, avec zoom lent et fondus enchaînés (ffmpeg). Il est lu en boucle dans la section du même nom, avec un bouton lecture/pause et une pause automatique si le visiteur a désactivé les animations.
 
 ## Structure éditoriale
 
@@ -47,6 +49,10 @@ Les photographies sont dans `public/images/` (originaux PNG) et `src/assets/` (v
 3. **Tactique** — schémas de terrain et lecture des systèmes.
 4. **Supporters** — la tribune comme moteur du match.
 5. **Le foot au féminin** — un public et des terrains retrouvés.
+
+## Sections
+
+Le site compte une galerie de trois gestes de joueurs à la fin de « Légendes », puis un film court entre le filet et la partie tactique.
 
 ## Technique
 

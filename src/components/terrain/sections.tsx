@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 
 import { formationLegend, legends, pitchLegend } from "./content";
 import { FormationDiagram, PitchDiagram } from "./diagrams";
+import { PlayersGallery } from "./imagery";
 import tribune from "../../assets/tribune.jpg";
 import feminin from "../../assets/feminin.jpg";
 
@@ -182,6 +183,7 @@ export function Legendes() {
             );
           })}
         </div>
+        <PlayersGallery />
       </div>
     </section>
   );

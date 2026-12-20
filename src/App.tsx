@@ -1,5 +1,5 @@
 import { Hero, SiteFooter, SiteHeader } from "./components/terrain/chrome";
-import { BallBand, NetBand } from "./components/terrain/imagery";
+import { BallBand, FilmGeste, NetBand } from "./components/terrain/imagery";
 import { Feminin, LeJeu, Legendes, Supporters, Tactique } from "./components/terrain/sections";
 import { useScrollReveal } from "./components/terrain/use-scroll-reveal";
 
@@ -21,6 +21,7 @@ export function App() {
         <BallBand />
         <Legendes />
         <NetBand />
+        <FilmGeste />
         <Tactique />
         <Supporters />
         <Feminin />
