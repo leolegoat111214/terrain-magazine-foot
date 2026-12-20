@@ -211,7 +211,7 @@ export function FilmGeste() {
         </div>
 
         <figure data-reveal className="lg:col-span-6 lg:col-start-7">
-          <div className="relative mx-auto w-full max-w-[440px] overflow-hidden border border-border bg-background">
+          <div className="relative w-full max-w-[440px] overflow-hidden border border-border bg-background">
             <video
               ref={videoRef}
               className="aspect-[3/4] w-full object-cover"
@@ -226,8 +226,8 @@ export function FilmGeste() {
               <source src={gesteFoot} type="video/mp4" />
             </video>
           </div>
-          <figcaption className="mx-auto mt-4 flex w-full max-w-[440px] flex-col gap-1 border-t border-border pt-3 md:flex-row md:items-baseline md:justify-between">
-            <p className="label-caps text-foreground/90">Le geste, répété jusqu’à devenir réflexe.</p>
+          <figcaption className="mt-4 flex flex-col gap-1 border-t border-border pt-3 md:flex-row md:items-baseline md:justify-between md:gap-6">
+            <p className="label-caps text-foreground/90">Le geste, répété jusqu’au réflexe.</p>
             <p className="label-caps text-muted-foreground">Terrain — Film</p>
           </figcaption>
         </figure>

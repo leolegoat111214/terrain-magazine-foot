@@ -31,7 +31,7 @@ export function SiteHeader() {
           </ul>
         </nav>
         <a
-          href="#le-jeu"
+          href="#legendes"
           aria-label="Lire le dernier numéro"
           className="label-caps shrink-0 border border-primary px-3 py-2 text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
         >
@@ -97,7 +97,7 @@ export function Hero() {
             raconte la grammaire, les accents et les silences.
           </p>
           <a
-            href="#le-jeu"
+            href="#legendes"
             className="label-caps group flex items-center gap-4 text-muted-foreground hover:text-primary md:col-span-5 md:justify-end lg:col-span-7"
           >
             <span>Défiler pour lire</span>

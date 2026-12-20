@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
 
-import { formationLegend, legends, pitchLegend } from "./content";
-import { FormationDiagram, PitchDiagram } from "./diagrams";
+import { formationLegend, legends } from "./content";
+import { FormationDiagram } from "./diagrams";
+import { LegendVideo } from "./videos";
 import { PlayersGallery } from "./imagery";
 import tribune from "../../assets/tribune.jpg";
 import feminin from "../../assets/feminin.jpg";
@@ -47,75 +48,6 @@ function SectionHead({
 
 const shell = "mx-auto max-w-[1500px] px-5 md:px-10";
 
-export function LeJeu() {
-  return (
-    <section id="le-jeu" aria-labelledby="h-le-jeu" className="py-20 md:py-32">
-      <div className={shell}>
-        <SectionHead
-          number="01"
-          label="Le jeu"
-          headingId="h-le-jeu"
-          title={
-            <>
-              Onze contre onze,
-              <br />
-              et un ballon
-            </>
-          }
-        />
-        <div className="mt-12 grid gap-12 md:mt-20 lg:grid-cols-12 lg:gap-10">
-          <div data-reveal className={`${prose} lg:col-span-5`}>
-            <p className="text-xl leading-relaxed text-foreground md:text-2xl">
-              Le football tient en une phrase, et c’est peut-être pour cela qu’il a conquis le
-              monde.
-            </p>
-            <p>
-              Deux équipes de onze joueurs se disputent un ballon sur un rectangle d’herbe, pendant
-              quatre-vingt-dix minutes partagées en deux mi-temps. Le but du jeu porte bien son nom
-              : faire franchir au ballon la ligne adverse, entre deux poteaux et sous une barre.
-            </p>
-            <p>
-              Tout le reste découle d’une contrainte : on ne touche pas le ballon avec les mains,
-              sauf le gardien, dans sa surface. De cet interdit naît une langue entière, faite de
-              passes, de contrôles, de feintes et de courses sans ballon. Le pied, outil maladroit
-              par nature, devient instrument de précision ; l’erreur n’est jamais loin, et c’est
-              elle qui donne son prix à chaque geste réussi.
-            </p>
-            <p>
-              Un match est un récit sans scénario. Il peut ne rien s’y passer pendant de longues
-              minutes, puis tout basculer sur une action. Cette rareté du but, que d’autres sports
-              jugeraient frustrante, fait du football un art de l’attente : on y apprend à regarder
-              l’espace autant que le ballon, le mouvement autant que le résultat.
-            </p>
-          </div>
-
-          <figure data-reveal className="lg:col-span-7 lg:pl-6">
-            <div className="-mx-5 border-y border-border bg-deep p-3 md:mx-0 md:border md:p-6">
-              <PitchDiagram />
-            </div>
-            <figcaption className="mt-6">
-              <p className="label-caps text-muted-foreground">
-                Fig. 1 — Le terrain et ses lignes réglementaires
-              </p>
-              <ol className="mt-4 grid grid-cols-1 border-t border-border sm:grid-cols-2 sm:gap-x-8">
-                {pitchLegend.map((item, i) => (
-                  <li
-                    key={item}
-                    className="flex items-baseline gap-4 border-b border-border py-2.5"
-                  >
-                    <span className="font-poster w-5 text-lg text-primary">{i + 1}</span>
-                    <span className="text-sm">{item}</span>
-                  </li>
-                ))}
-              </ol>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 const legendLayout = [
   "lg:col-span-7",
   "lg:col-span-5 lg:col-start-8 lg:mt-40",
@@ -132,7 +64,7 @@ export function Legendes() {
     >
       <div className={shell}>
         <SectionHead
-          number="02"
+          number="01"
           label="Légendes"
           headingId="h-legendes"
           title={
@@ -179,6 +111,14 @@ export function Legendes() {
                   </span>
                 </h3>
                 <p className="mt-6 max-w-[34rem] leading-[1.75] text-foreground/90">{l.text}</p>
+                <div className="mt-8 max-w-[34rem]">
+                  <LegendVideo
+                    videoId={l.video.id}
+                    channel={l.video.channel}
+                    title={l.video.title}
+                    name={l.name}
+                  />
+                </div>
               </article>
             );
           })}
@@ -194,7 +134,7 @@ export function Tactique() {
     <section id="tactique" aria-labelledby="h-tactique" className="py-20 md:py-32">
       <div className={shell}>
         <SectionHead
-          number="03"
+          number="02"
           label="Tactique"
           headingId="h-tactique"
           title={
@@ -271,7 +211,7 @@ export function Supporters() {
     >
       <div className={shell}>
         <SectionHead
-          number="04"
+          number="03"
           label="Supporters"
           headingId="h-supporters"
           title={
@@ -358,7 +298,7 @@ export function Feminin() {
     <section id="feminin" aria-labelledby="h-feminin" className="py-20 md:py-32">
       <div className={shell}>
         <SectionHead
-          number="05"
+          number="04"
           label="Le foot au féminin"
           headingId="h-feminin"
           title={

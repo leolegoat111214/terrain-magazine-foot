@@ -44,11 +44,23 @@ Le film « Le geste, avant l'idée » est un montage muet de 16 secondes assembl
 
 ## Structure éditoriale
 
-1. **Le jeu** — ce qui fait du football une langue commune.
-2. **Légendes** — les figures qui ont façonné l'histoire du jeu.
-3. **Tactique** — schémas de terrain et lecture des systèmes.
-4. **Supporters** — la tribune comme moteur du match.
-5. **Le foot au féminin** — un public et des terrains retrouvés.
+1. **Légendes** — Pelé, Maradona, Zidane et Marta, chacun accompagné d'une compilation de dribbles.
+2. **Tactique** — schémas de terrain et lecture des systèmes.
+3. **Supporters** — la tribune comme moteur du match.
+4. **Le foot au féminin** — un public et des terrains retrouvés.
+
+## Vidéos des légendes
+
+Chaque légende est accompagnée d'une compilation de dribbles hébergée sur YouTube, affichée sous forme d'aperçu cliquable : l'iframe n'est chargée qu'au clic, ce qui garde la page légère. Les vidéos restent la propriété de leurs auteurs, crédités sous chaque aperçu avec un lien vers la source.
+
+| Légende | Chaîne | Identifiant |
+| --- | --- | --- |
+| Pelé | febmariano | uqLG9WPKvUE |
+| Maradona | rudy14240 | UwfqJHnNFAY |
+| Zidane | IBM Football | Bz181MU9aWQ |
+| Marta | Sport LS17 | X28R1XH4W6A |
+
+Pour remplacer une vidéo, modifie le champ `video` de la légende concernée dans `src/components/terrain/content.ts`.
 
 ## Sections
 
