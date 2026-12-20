@@ -51,7 +51,7 @@ Le film « Le geste, avant l'idée » est un montage muet de 16 secondes assembl
 
 ## Vidéos des légendes
 
-Chaque légende est accompagnée d'une compilation de dribbles hébergée sur YouTube, affichée sous forme d'aperçu cliquable : l'iframe n'est chargée qu'au clic, ce qui garde la page légère. Les vidéos restent la propriété de leurs auteurs, crédités sous chaque aperçu avec un lien vers la source.
+Chaque légende est accompagnée d'une compilation de dribbles hébergée sur YouTube et lue directement dans la page. L'aperçu affiche une vignette, et le lecteur YouTube n'est chargé qu'au clic, ce qui garde la page légère. Un lien de secours vers YouTube est proposé sous chaque lecteur si le navigateur bloque la lecture intégrée. Les vidéos restent la propriété de leurs auteurs, crédités sous chaque lecteur avec un lien vers la source.
 
 | Légende | Chaîne | Identifiant |
 | --- | --- | --- |
